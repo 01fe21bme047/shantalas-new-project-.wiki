@@ -7,6 +7,7 @@
 Introducing my team members to the engineering exploration by the following details
 
 1. Student name 
+1. student address
 1.  Student roll no
 1. Student division
 1. student branch 
