@@ -8,4 +8,4 @@
 
 ![exploration](https://blog.hubspot.com/hubfs/michael-jordan-teamwork-quote-1.png)
 
-Here are the members of B division 
+Here are our members of B division with team of 4 members
